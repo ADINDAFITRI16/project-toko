@@ -10,6 +10,7 @@
     import NavFooter from '@/components/NavFooter.svelte';
     import NavMain from '@/components/NavMain.svelte';
     import NavUser from '@/components/NavUser.svelte';
+    import PackageIcon from '@lucide/svelte/icons/package';
     import {
         Sidebar,
         SidebarContent,
@@ -22,6 +23,7 @@
     import { toUrl } from '@/lib/utils';
     import { dashboard } from '@/routes';
     import type { NavItem } from '@/types';
+    
 
     let {
         children,
@@ -39,6 +41,11 @@
             title: 'Tentang Aplikasi',
             href: '/tentang',
             icon: Info,
+        },
+        {
+            title: 'Product',
+            href: '/products',
+            icon: PackageIcon,
         },
     ];
 

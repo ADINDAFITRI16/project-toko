@@ -72,11 +72,15 @@ npm.cmd run dev
 
 Akses aplikasi:
 
-http://localhost:8000
+http://localhost:8000/
 
 Halaman Tentang:
 
 http://localhost:8000/tentang
+
+Login :
+- username : admin@toko.com
+- Password : Admin12345
 
 ## Bukti Pengujian
 Dokumentasi pengujian Network:
